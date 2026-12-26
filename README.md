@@ -1,6 +1,6 @@
 ![image](https://user-images.githubusercontent.com/29778307/115323869-4108e880-a15f-11eb-9675-947f42e7a58f.png)
 
-<h4>I am 25 years old, a Computer Science student and I have as main objective to improve my knowledge in
+<h4>I am 30 years old, a Computer Science student and I have as main objective to improve my knowledge in
 different areas of programming languages, having greater interest in the area of Web and mobile development. 
 
 I i'm a very enthusiast of technology, computer science and its applications. I love reading and learning everything, fond of art, literature, music. As a Student and developer, i try to improve and learn the systems developement process.</h4>
